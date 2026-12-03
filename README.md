@@ -2,6 +2,8 @@
 
 *[Leggi in italiano](README.it.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![Mission 1 in 21:9 at 3440x1440](docs/screenshot.png)
 
 **Master of the Skies: The Red Ace** (Small Rockets, 2002) running on Windows 10 and 11. The game was made for
@@ -115,3 +117,7 @@ Environment variables read by `ddraw.dll`:
 
 The code in this repository is under the [MIT License](LICENSE). Master of the Skies: The Red Ace and its data belong
 to their rights holders.
+
+## Support
+
+This project is free. If it is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/xsauroxplayer).

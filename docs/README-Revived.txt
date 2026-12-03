@@ -1,5 +1,6 @@
 THE RED ACE - REVIVED
 https://github.com/XSauroxPlayer/The-Red-Ace-Revived
+Support / Supporto: https://ko-fi.com/xsauroxplayer
 
 Master of the Skies: The Red Ace (Small Rockets, 2002) for Windows 10 and 11.
 No installation needed: run RedAce.exe.

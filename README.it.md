@@ -2,6 +2,8 @@
 
 *[Read in English](README.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![La missione 1 in 21:9 a 3440x1440](docs/screenshot.png)
 
 **Master of the Skies: The Red Ace** (Small Rockets, 2002) su Windows 10 e 11. Il gioco era fatto per DirectDraw e
@@ -93,3 +95,7 @@ successo; le variabili d'ambiente `RAW_*` sono descritte nel [README inglese](RE
 
 Il codice di questo repository è sotto [licenza MIT](LICENSE). Master of the Skies: The Red Ace e i suoi dati
 appartengono ai rispettivi titolari dei diritti.
+
+## Supporto
+
+Questo progetto è gratuito. Se ti è utile, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/xsauroxplayer).
